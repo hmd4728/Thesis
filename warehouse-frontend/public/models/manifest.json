@@ -1,0 +1,98 @@
+{
+  "vehicles": [
+    {
+      "name": "forklift.glb",
+      "path": "/models/vehicles/forklift.glb",
+      "exists": true,
+      "size_bytes": 3306040
+    },
+    {
+      "name": "palletrobot.glb",
+      "path": "/models/vehicles/palletrobot.glb",
+      "exists": true,
+      "size_bytes": 1047120
+    },
+    {
+      "name": "reachlift.glb",
+      "path": "/models/vehicles/reachlift.glb",
+      "exists": true,
+      "size_bytes": 1546068
+    },
+    {
+      "name": "worker.glb",
+      "path": "/models/vehicles/worker.glb",
+      "exists": true,
+      "size_bytes": 5717472
+    }
+  ],
+  "environment": [
+    {
+      "name": "building.glb",
+      "path": "/models/environment/building.glb",
+      "exists": true,
+      "size_bytes": 5808156
+    },
+    {
+      "name": "shelf.glb",
+      "path": "/models/environment/shelf.glb",
+      "exists": true,
+      "size_bytes": 1115668
+    },
+    {
+      "name": "light-fixture.glb",
+      "path": "/models/environment/light-fixture.glb",
+      "exists": true,
+      "size_bytes": 10500
+    },
+    {
+      "name": "sunoko.glb",
+      "path": "/models/environment/sunoko.glb",
+      "exists": true,
+      "size_bytes": 2076712
+    }
+  ],
+  "items": [
+    {
+      "name": "cardboard-a.glb",
+      "path": "/models/items/cardboard-a.glb",
+      "exists": true,
+      "size_bytes": 282812
+    },
+    {
+      "name": "cardboard-b.glb",
+      "path": "/models/items/cardboard-b.glb",
+      "exists": true,
+      "size_bytes": 212216
+    },
+    {
+      "name": "cardboard-c.glb",
+      "path": "/models/items/cardboard-c.glb",
+      "exists": true,
+      "size_bytes": 191976
+    },
+    {
+      "name": "pallet.glb",
+      "path": "/models/items/pallet.glb",
+      "exists": true,
+      "size_bytes": 8328
+    },
+    {
+      "name": "plastic-box-a.glb",
+      "path": "/models/items/plastic-box-a.glb",
+      "exists": true,
+      "size_bytes": 451036
+    },
+    {
+      "name": "plastic-box-b.glb",
+      "path": "/models/items/plastic-box-b.glb",
+      "exists": true,
+      "size_bytes": 344048
+    },
+    {
+      "name": "trolley.glb",
+      "path": "/models/items/trolley.glb",
+      "exists": true,
+      "size_bytes": 59472
+    }
+  ]
+}
